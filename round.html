@@ -59,8 +59,10 @@ padding: 20px;
   left: 50%;
   transform: translateX(-50%);
   margin: 0;
-  font-size: 38px;
   white-space: nowrap;
+        font-size: 1.8em;
+        font-weight: bold;
+        color: #b4f0f0;
 }
 
 .container {
@@ -72,11 +74,14 @@ margin: 0 auto;
 text-align: center;
 margin-bottom: 30px;
 }
-.back-button { position: fixed; top: max(48px, env(safe-area-inset-top) + 20px); left: 22px; width: 44px; height: 44px; padding: 0; font-size: 1.8em; font-weight: bold; 
-       background: white;
-       color: #145454;
-    border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;z-index: 100;}
-
+.back-button { 
+  display: flex;
+  margin-left: 15px;
+  width: 44px; height: 44px; padding: 0; font-size: 1.8em; 
+  font-weight: bold; 
+  background-color: #CFF9FF;
+  color: #1a1a2e;
+  border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;z-index: 100;}
   
     .back-button:hover {
         background: linear-gradient(135deg, #4A628A, #7AB2D3);
@@ -492,20 +497,29 @@ margin-top: 30px;
         display: none;  /* 입력창 숨기기 */
     }    
 }
-@media (max-width: 480px) {   
-.back-button { top: max(30px, env(safe-area-inset-top) + 10px); left: 10px; width: 40px; height: 40px; font-size: 1.5em; }
+@media (max-width: 480px) {  
+.toolbar h1 {
+  font-size: 1.4rem;
 }
+ .back-button { width: 40px; height: 40px; font-size: 1.5em; }
+}    
 </style>
 </head>
 <body>
-  <button class="back-button"  onclick="location.href='index.html'">
+<link rel="stylesheet" href="toolbar.css">
+<div class="toolbar">
+<button class="back-button"  onclick="location.href='index.html'">
    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
  </button>
+<h1>모음 라운드</h1>
+</div> <!-- .toolbar -->
+
+    
+    
 <div class="container">
   <div class="header">
-    <h1 class="title">모음 라운드</h1>
     <p class="subtitle" id="categoryTitle">게임을 시작하세요</p>
 </div>
 
